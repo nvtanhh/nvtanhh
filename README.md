@@ -31,9 +31,9 @@ I build lots of small iOS apps on my own. Design, code, App Store listing, launc
       <a href="https://apps.apple.com/us/app/colorbloom-kids/id6805178687"><img src="https://img.shields.io/badge/App%20Store-Live-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://apps.apple.com/vn/app/yesly-dog-clicker-training/id6843174371">Yesly</a></h3>
+      <h3><a href="https://apps.apple.com/us/app/yesly-dog-clicker-training/id6843174371">Yesly</a></h3>
       Step-by-step dog and puppy clicker training.<br/><br/>
-      <a href="https://apps.apple.com/vn/app/yesly-dog-clicker-training/id6843174371"><img src="https://img.shields.io/badge/App%20Store-Live-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
+      <a href="https://apps.apple.com/us/app/yesly-dog-clicker-training/id6843174371"><img src="https://img.shields.io/badge/App%20Store-Live-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
     </td>
   </tr>
   <tr>
