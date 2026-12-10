@@ -22,6 +22,7 @@ I build lots of small iOS apps on my own. Design, code, App Store listing, launc
       <h3><a href="https://apps.apple.com/us/app/rapdi-t%C3%ACm-v%E1%BA%A7n-vi%E1%BA%BFt-rap/id6817419911">Rapdi</a></h3>
       Rhyme finder and lyric helper for Vietnamese and English rap.<br/><br/>
       <a href="https://apps.apple.com/us/app/rapdi-t%C3%ACm-v%E1%BA%A7n-vi%E1%BA%BFt-rap/id6817419911"><img src="https://img.shields.io/badge/App%20Store-Live-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
+      <a href="https://rapdi.app"><img src="https://img.shields.io/badge/Website-rapdi.app-555?style=flat-square" alt="Website" /></a>
     </td>
   </tr>
   <tr>
