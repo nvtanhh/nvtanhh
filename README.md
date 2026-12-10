@@ -69,7 +69,12 @@ I build lots of small iOS apps on my own. Design, code, App Store listing, launc
 
 ## 👋 Say hi
 
-I like talking about indie apps, App Store launches, and shipping solo. Feedback on any of my apps is welcome.
+I like talking about indie apps, App Store launches, and shipping solo. Feedback on any of my apps is welcome, and so are collaboration and work inquiries.
+
+<p>
+  <a href="mailto:nvtanh.dev@gmail.com"><img src="https://img.shields.io/badge/Email-nvtanh.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/nvtanh/"><img src="https://img.shields.io/badge/LinkedIn-nvtanh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
 <p>
   <a href="https://midvia.vercel.app/privacy.html"><img src="https://img.shields.io/badge/Midvia-Privacy%20policy-555?style=flat-square" alt="Midvia privacy policy" /></a>
